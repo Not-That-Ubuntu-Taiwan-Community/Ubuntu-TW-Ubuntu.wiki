@@ -1,0 +1,1 @@
+* [DesktopTeam/Specs/Oneiric/LocalizedCDImageTools - Ubuntu Wiki](https://wiki.ubuntu.com/DesktopTeam/Specs/Oneiric/LocalizedCDImageTools?highlight=%28ubuntu-defaults-image%29)
